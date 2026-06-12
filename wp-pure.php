@@ -20,16 +20,16 @@
 /**
  * Activate the plugin.
  */
-function pluginprefix_activate() {
+function wppure_activate() {
   // ...
 }
-register_activation_hook( __FILE__, 'pluginprefix_activate' );
+register_activation_hook( __FILE__, 'wppure_activate' );
 
 /**
  * Deactivate the plugin.
  */
-function pluginprefix_deactivate() {
+function wppure_deactivate() {
 	// ...
 }
-register_deactivation_hook( __FILE__, 'pluginprefix_deactivate' );
+register_deactivation_hook( __FILE__, 'wppure_deactivate' );
 ?>
